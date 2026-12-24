@@ -1,3 +1,5 @@
+![Electricity Demand Dashboard](electricity_dashboard.png)
+
 Thailand Electricity Demand Analysis (2023–2024)
 
 Project Overview
